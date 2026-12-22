@@ -1,0 +1,13 @@
+# Colab already has pillow, numpy and matplotlib.
+# The notebook runs: %pip install -q -U rembg onnxruntime pillow numpy matplotlib
+rembg
+onnxruntime
+numpy
+pillow
+matplotlib
+
+# Optional, for alpha matting (hair and fur):
+#   pip install pymatting
+# Local helper tests only need numpy:
+#   pip install numpy
+#   python -m unittest discover -s tests -t .
